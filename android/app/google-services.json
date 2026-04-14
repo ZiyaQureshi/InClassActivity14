@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "594424309014",
+    "project_id": "flutter-fcm-activity",
+    "storage_bucket": "flutter-fcm-activity.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:594424309014:android:025b6a7973887230e19c37",
+        "android_client_info": {
+          "package_name": "com.example.firebase_cloud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCx4evv4J6pwRxxoj_uEsO_Bam0R87x6II"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
